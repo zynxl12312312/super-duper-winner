@@ -1,0 +1,13 @@
+{
+  "key.category.minecraftphone.main": "Minecraft Phone",
+  "key.minecraftphone.toggle": "Show / hide phone",
+  "key.minecraftphone.interact": "Use phone (mouse mode)",
+  "key.minecraftphone.rotl": "Tilt phone left (hold) / edit mode rotate left",
+  "key.minecraftphone.rotr": "Tilt phone right (hold) / edit mode rotate right",
+  "key.minecraftphone.wallpaper": "Next wallpaper theme",
+  "key.minecraftphone.landscape": "Portrait / landscape",
+  "key.minecraftphone.edit": "Move / rotate phone (edit mode)",
+  "key.minecraftphone.editbigger": "Edit mode: bigger",
+  "key.minecraftphone.editsmaller": "Edit mode: smaller",
+  "key.minecraftphone.editreset": "Edit mode: reset position"
+}

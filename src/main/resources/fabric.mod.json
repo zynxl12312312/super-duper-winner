@@ -1,0 +1,16 @@
+{
+  "schemaVersion": 1,
+  "id": "minecraftphone",
+  "version": "${version}",
+  "name": "Minecraft Phone",
+  "description": "A client-side phone with a real browser: YouTube, TikTok, Google, Spotify with your own accounts.",
+  "environment": "client",
+  "entrypoints": { "client": ["com.minecraftphone.PhoneModClient"] },
+  "depends": {
+    "fabricloader": ">=0.16.0",
+    "minecraft": "~1.21.11",
+    "java": ">=21",
+    "fabric-api": "*",
+    "mcef-modern": "*"
+  }
+}
